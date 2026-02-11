@@ -1,0 +1,35 @@
+{
+  "experiment_1_baseline": {
+    "r2": 0.5009842500431063,
+    "mae": 118317391.82366453,
+    "features_used": 49
+  },
+  "experiment_2_actor_only": {
+    "r2": 0.28787037004691285,
+    "mae": 144471379.65716863,
+    "features_used": 16
+  },
+  "experiment_3_full": {
+    "r2": 0.4017860924421002,
+    "mae": 123995481.7898186,
+    "features_used": 65
+  },
+  "statistical_test": {
+    "with_alist_mean": 633248010.5271318,
+    "without_alist_mean": 127945880.09480122,
+    "revenue_difference": 505302130.4323306,
+    "t_statistic": 18.01274367726016,
+    "p_value": 6.268733837509672e-61,
+    "significant": true
+  },
+  "contribution_analysis": {
+    "actor_contribution_pct": -24.6892959878399,
+    "other_contribution_pct": 28.352330889004897
+  },
+  "hypothesis_validation": {
+    "actor_more_predictive_than_baseline": false,
+    "actor_contribution_over_40pct": false,
+    "alist_statistically_significant": true,
+    "overall_validated": false
+  }
+}
